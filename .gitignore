@@ -1,0 +1,50 @@
+# ==========================================
+# Backend PHP
+# ==========================================
+api/vendor/
+api/composer.phar
+api/.env
+api/.env.*
+api/*.log
+api/storage/
+api/cache/
+
+# ==========================================
+# Frontend Angular
+# ==========================================
+factura/node_modules/
+factura/.angular/
+factura/tmp/
+factura/out-tsc/
+factura/.env
+factura/.env.*
+factura/*.log
+factura/npm-debug.log*
+factura/yarn-debug.log*
+factura/yarn-error.log*
+factura/pnpm-debug.log*
+factura/coverage/
+factura/.nyc_output/
+
+# ==========================================
+# Docker y datos locales
+# ==========================================
+.env
+.env.*
+!.env.example
+*.sql
+*.sqlite
+*.sqlite3
+
+# ==========================================
+# Sistema operativo y editores
+# ==========================================
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/tasks.json
+!.vscode/launch.json
+*.swp
+*.swo
