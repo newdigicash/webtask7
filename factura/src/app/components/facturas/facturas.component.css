@@ -1,0 +1,75 @@
+.facturas-container {
+  max-width: 1100px;
+  margin: 24px auto;
+  padding: 0 16px;
+  font-family: Arial, sans-serif;
+}
+
+h2 {
+  margin-bottom: 16px;
+  font-size: 1.4rem;
+}
+
+.alert-error {
+  background-color: #fdecea;
+  color: #842029;
+  border: 1px solid #f5c2c7;
+  padding: 10px 14px;
+  border-radius: 4px;
+  margin-bottom: 14px;
+}
+
+.estado-texto,
+.sin-registros {
+  text-align: center;
+  padding: 18px;
+}
+
+.tabla-wrapper {
+  overflow-x: auto;
+}
+
+.facturas-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.facturas-table th,
+.facturas-table td {
+  border: 1px solid #d0d7de;
+  padding: 10px 12px;
+  text-align: left;
+}
+
+.facturas-table thead th {
+  background-color: #f6f8fa;
+  font-weight: 600;
+}
+
+.col-total {
+  text-align: right;
+}
+
+.col-accion {
+  text-align: center;
+  width: 110px;
+}
+
+.btn-ride {
+  background-color: #ffc107;
+  color: #1f2328;
+  border: 1px solid #e0a800;
+  border-radius: 4px;
+  padding: 6px 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.btn-ride:hover:not(:disabled) {
+  background-color: #e0a800;
+}
+
+.btn-ride:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}

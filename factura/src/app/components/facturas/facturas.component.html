@@ -1,0 +1,53 @@
+<section class="facturas-container">
+  <h2>Facturas</h2>
+
+  @if (errorMensaje()) {
+    <div class="alert-error">{{ errorMensaje() }}</div>
+  }
+
+  @if (cargando()) {
+    <p class="estado-texto">Cargando facturas...</p>
+  } @else {
+    <div class="tabla-wrapper">
+      <table class="facturas-table">
+        <thead>
+          <tr>
+            <th>Comprobante</th>
+            <th>Fecha emisión</th>
+            <th>Identificación</th>
+            <th>Cliente</th>
+            <th>Estado</th>
+            <th class="col-total">Total</th>
+            <th class="col-accion">RIDE</th>
+          </tr>
+        </thead>
+        <tbody>
+          @for (factura of facturas(); track factura.id) {
+            <tr>
+              <td>{{ factura.numero_comprobante }}</td>
+              <td>{{ factura.fecha_emision }}</td>
+              <td>{{ factura.identificacion }}</td>
+              <td>{{ factura.comprador }}</td>
+              <td>{{ factura.estado }}</td>
+              <td class="col-total">{{ factura.importe_total | number:'1.2-2' }}</td>
+              <td class="col-accion">
+                <button
+                  type="button"
+                  class="btn-ride"
+                  [disabled]="generandoId() === factura.id"
+                  (click)="mostrarRide(factura.id)"
+                >
+                  {{ generandoId() === factura.id ? 'Generando...' : 'RIDE' }}
+                </button>
+              </td>
+            </tr>
+          } @empty {
+            <tr>
+              <td colspan="7" class="sin-registros">No hay facturas registradas.</td>
+            </tr>
+          }
+        </tbody>
+      </table>
+    </div>
+  }
+</section>
