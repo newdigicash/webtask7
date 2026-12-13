@@ -1,7 +1,7 @@
 # Semana 7 - Tarea 1
 Generar el reporte de la factura usando jsPDF
 ## Organización
-El backend construido en PHP y MySQL está en la carpeta api, mientras que el frontend elaborado en Angular está en la caperta factura. Existe una ejemplo de [factura](./factura1.pdf) generado.
+El backend construido en PHP y MySQL está en la carpeta api, mientras que el frontend elaborado en Angular está en la caperta factura. Existe un ejemplo de [factura](./factura1.pdf) generado.
 ## Configuración
 - Tras descargar el fuente, ejecutar `docker compose up -d` o sino `docker-compose up -d` para configurar la libería PDO, crear el esquema, poblar la base de datos y luego levantar el servidor apache en el puerto **8080**.
 ## Ejecución
